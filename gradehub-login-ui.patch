@@ -1,0 +1,162 @@
+diff --git a/public/css/app.css b/public/css/app.css
+index 285b052..879c6db 100644
+--- a/public/css/app.css
++++ b/public/css/app.css
+@@ -1662,3 +1662,124 @@ .auth-switch-copy {
+ .auth-footer {
+     margin-top: 12px !important;
+ }
++
++/* GradeHub campus login refresh — presentation only */
++.auth-page {
++    --auth-gold: #f5c64d;
++    --auth-gold-light: #ffdf82;
++    --auth-muted: #b8c5d9;
++    display: flex;
++    justify-content: flex-end;
++    align-items: center;
++    min-height: 100vh;
++    min-height: 100svh;
++    padding: 34px clamp(22px, 4vw, 68px);
++    background: #071a35;
++    background-image: linear-gradient(90deg, rgba(5, 20, 43, .02) 0%, rgba(5, 20, 43, .08) 47%, rgba(5, 20, 43, .88) 68%, #071a35 100%), url('/images/gradehub-campus-login.jpg');
++    background-repeat: no-repeat;
++    background-position: center, left center;
++    background-size: cover, auto 100%;
++}
++.auth-atmosphere { display: none; }
++.auth-stage {
++    width: min(100%, 545px);
++    margin-left: auto;
++    gap: 0;
++}
++.auth-card {
++    padding: 30px 34px 23px;
++    border: 1px solid rgba(246, 198, 77, .78);
++    border-radius: 24px;
++    background: linear-gradient(155deg, rgba(13, 43, 79, .97), rgba(5, 23, 48, .98));
++    box-shadow: 0 24px 70px rgba(0, 0, 0, .42), inset 0 1px rgba(255,255,255,.09);
++    backdrop-filter: blur(16px);
++}
++.auth-card::before {
++    inset: 0 10% auto;
++    background: linear-gradient(90deg, transparent, rgba(255, 218, 123, .95), transparent);
++}
++.auth-brand { justify-content: center; gap: 11px; }
++.auth-brand-mark {
++    color: #102b4c;
++    background: linear-gradient(135deg, #ffe59b, #eab83e);
++    box-shadow: 0 6px 22px rgba(245, 198, 77, .2);
++}
++.auth-brand-copy { text-align: left; }
++.auth-brand-copy strong { font-size: 34px; letter-spacing: -.055em; }
++.auth-brand-copy strong::first-letter { color: #fff; }
++.auth-brand-copy small { color: #e0e8f4; font-size: 13px; }
++.auth-brand-status { color: #f8d77d; border-color: rgba(248,215,125,.28); }
++.auth-heading { margin: 22px 0 18px; text-align: center; }
++.auth-eyebrow { color: #f6d16d; letter-spacing: .16em; }
++.auth-heading h1 { color: #fff; font-size: clamp(25px, 3vw, 31px); }
++.auth-heading p { color: #bdcce0; }
++.auth-tabs {
++    display: grid;
++    grid-template-columns: 1fr 1fr;
++    gap: 5px;
++    padding: 5px;
++    margin: 24px 0 0;
++    border-radius: 999px;
++    background: rgba(2, 15, 34, .46);
++}
++.auth-tabs a {
++    display: block;
++    padding: 11px 14px;
++    border-radius: 999px;
++    color: #d4dfef;
++    text-align: center;
++    text-decoration: none;
++    font-size: 15px;
++    font-weight: 650;
++    transition: background .2s ease, color .2s ease, box-shadow .2s ease;
++}
++.auth-tabs a:hover { color: #fff; background: rgba(255,255,255,.07); }
++.auth-tabs a.active {
++    color: #17243a;
++    background: linear-gradient(100deg, #ffe18a, #efbd42);
++    box-shadow: 0 4px 15px rgba(232, 181, 56, .2);
++}
++.auth-field label, .auth-label-row label { color: #e8eef8; }
++.auth-label-hint, .auth-field > small, .auth-strength { color: #aebdd2; }
++.auth-input-wrap {
++    border: 1px solid rgba(174, 196, 225, .36);
++    background: rgba(4, 19, 40, .36);
++}
++.auth-input-wrap:focus-within { border-color: #f4cb60; box-shadow: 0 0 0 3px rgba(244,203,96,.12); }
++.auth-input-wrap svg { color: #e5edf9; }
++.auth-input-wrap input { color: #fff; }
++.auth-input-wrap input::placeholder { color: #aab9ce; }
++.auth-password-toggle { color: #f4d477; }
++.auth-check { color: #e8eef8; }
++.auth-secure-note { color: #d3dfef; }
++.auth-submit {
++    color: #17243a;
++    background: linear-gradient(100deg, #ffe18a, #efbd42);
++    box-shadow: 0 7px 20px rgba(224, 172, 47, .2);
++}
++.auth-submit:hover { filter: brightness(1.06); transform: translateY(-1px); }
++.auth-submit-arrow { color: #17243a; }
++.auth-switch-copy { color: #d1dced; }
++.auth-switch-copy a { color: #ffda70; }
++.auth-footer { color: #aebdd2; border-color: rgba(174,196,225,.18); }
++.auth-bottom-note { color: #f6e7bf; text-align: right; width: 100%; padding: 0 8px; font-style: italic; }
++.auth-notice.error { color: #ffd3d3; background: rgba(173, 43, 55, .2); border-color: rgba(255,130,130,.35); }
++.auth-notice.success { color: #c9f5df; background: rgba(28, 145, 91, .18); border-color: rgba(112,220,166,.3); }
++@media (max-width: 900px) {
++    .auth-page {
++        justify-content: center;
++        padding: 26px 16px;
++        background-image: linear-gradient(90deg, rgba(5,20,43,.78), rgba(5,20,43,.9)), url('/images/gradehub-campus-login.jpg');
++        background-position: center, left center;
++    }
++    .auth-stage { width: min(100%, 510px); margin: 0 auto; }
++}
++@media (max-width: 520px) {
++    .auth-page { padding: 16px 12px; }
++    .auth-card { padding: 24px 20px 19px; border-radius: 19px; }
++    .auth-brand-copy strong { font-size: 29px; }
++    .auth-brand-mark { width: 40px; height: 40px; }
++    .auth-brand-status { display: none; }
++    .auth-heading { margin: 18px 0 15px; }
++    .auth-bottom-note { text-align: center; margin-top: 13px; }
++}
+diff --git a/resources/views/auth/login.blade.php b/resources/views/auth/login.blade.php
+index 1bb2a8d..e89d830 100644
+--- a/resources/views/auth/login.blade.php
++++ b/resources/views/auth/login.blade.php
+@@ -37,6 +37,11 @@
+                 <span class="auth-brand-status"><i></i> Academic Portal</span>
+             </a>
+ 
++            <nav class="auth-tabs" aria-label="Authentication">
++                <a href="{{ route('login') }}" class="{{ $mode === 'login' ? 'active' : '' }}" @if ($mode === 'login') aria-current="page" @endif>Login</a>
++                <a href="{{ route('register') }}" class="{{ $mode === 'register' ? 'active' : '' }}" @if ($mode === 'register') aria-current="page" @endif>Register</a>
++            </nav>
++
+             <div class="auth-heading">
+                 <span class="auth-eyebrow">{{ $mode === 'register' ? 'GET STARTED' : 'WELCOME TO GRADEHUB' }}</span>
+                 <h1 id="auth-title">{{ $mode === 'register' ? 'Create your account' : 'Welcome back.' }}</h1>
+@@ -120,13 +125,13 @@
+                 </button>
+             </form>
+ 
+-            <p class="auth-switch-copy">{{ $mode === 'register' ? 'Already have an account?' : "Don't have an account yet?" }}
+-                <a href="{{ $mode === 'register' ? route('login') : route('register') }}">{{ $mode === 'register' ? 'Sign in' : 'Create one' }}</a>
++            <p class="auth-switch-copy">{{ $mode === 'register' ? 'Already have an account?' : "Don't have an account?" }}
++                <a href="{{ $mode === 'register' ? route('login') : route('register') }}">{{ $mode === 'register' ? 'Login here' : 'Register here' }}</a>
+             </p>
+ 
+             <footer class="auth-footer"><span>© {{ date('Y') }} GradeHub</span><span><i></i> The Fisher Valley College Inc.</span></footer>
+         </section>
+-        <p class="auth-bottom-note">A smarter way to stay connected with your academic journey.</p>
++        <p class="auth-bottom-note">“Building a Better Future Together”</p>
+     </main>
+ 
+     <script src="{{ asset('js/app.js') }}" defer></script>
